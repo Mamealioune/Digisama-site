@@ -1,0 +1,815 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digisama - Agence Digitale Premium</title>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <!-- SVG filter & defs pour l'effet granulaire -->
+    <svg width="0" height="0" style="position:absolute; left:-9999px; top:-9999px; pointer-events:none;">
+        <defs>
+            <filter id="granular" filterUnits="userSpaceOnUse">
+                <feTurbulence id="noise" type="fractalNoise" baseFrequency="0.02" numOctaves="2" stitchTiles="stitch" result="noise"/>
+                <feDisplacementMap id="dispm" in="SourceGraphic" in2="noise" scale="0" xChannelSelector="R" yChannelSelector="G"/>
+            </filter>
+        </defs>
+    </svg>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">
+            <img src="Images/Digisama logo resize.png" alt="logo">
+        </div>
+
+        <!-- hamburger button -->
+        <button class="hamburger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-links">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#temoignages">Témoignages</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="cta-btn" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">
+            Démarrer un projet
+        </button>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="accueil">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>Transformez vos <span class="highlight">idées digitales</span> en succès</h1>
+                <p>Agence digitale premium spécialisée dans la création d'expériences web exceptionnelles et la croissance de votre présence en ligne.</p>
+                <div class="hero-buttons">
+                    <button class="btn-primary" onclick="document.getElementById('services').scrollIntoView({behavior: 'smooth'})">
+                        Découvrir nos services
+                    </button>
+                    <button class="btn-secondary" onclick="document.getElementById('portfolio').scrollIntoView({behavior: 'smooth'})">
+                        Voir nos projets
+                    </button>
+                </div>
+            </div>
+             <div class="hero-visual">
+                <!-- decor image sits under the floating card -->
+                <img src="./Images/charlesdeluvio-Lks7vei-eAg-unsplash.jpg" alt="" class="hero-decor" aria-hidden="true">
+                <div class="floating-card hero-logo-wrapper" id="hero-logo">
+                    <img src="Images/Digisama logo resize.png" alt="logo Digisama" class="hero-logo-base">
+                    <img src="Images/Digisama logo resize.png" alt="" aria-hidden="true" class="hero-logo-disp">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+   <!-- ...existing code... -->
+    <!-- Stats Section -->
+     
+    <section class="stats">
+         
+        <div class="stat-item">
+          
+            <div class="stat-number" data-target="150" data-suffix="+">0</div>
+            <div class="stat-label">Projets réalisés</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-number" data-target="98" data-suffix="%">0</div>
+            <div class="stat-label">Clients satisfaits</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-number" data-target="50" data-suffix="+">0</div>
+            <div class="stat-label">Clients actifs</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-number" data-target="5" data-suffix="+">0</div>
+            <div class="stat-label">Années d'expérience</div>
+        </div>
+    </section>
+<!-- ...existing code... -->
+
+<section class="services" id="services">
+        <h2 class="section-title">Nos Services</h2>
+        <p class="section-subtitle">Des solutions digitales complètes pour propulser votre entreprise</p>
+        <div class="services-grid">
+            <div class="service-card">
+                <span class="service-badge">Populaire</span>
+                <div class="service-icon">
+                    <i class="fa-solid fa-code"></i>
+                </div>
+                <h3>Développement Web</h3>
+                <p>Sites web modernes, performants et responsive. Applications web sur mesure adaptées à vos besoins spécifiques.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fa-solid fa-palette"></i>
+                </div>
+                <h3>Design UX/UI</h3>
+                <p>Interfaces intuitives et esthétiques qui captivent vos utilisateurs et optimisent l'expérience digitale.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fa-solid fa-mobile-screen-button"></i>
+                </div>
+                <h3>Applications Mobile</h3>
+                <p>Applications natives et hybrides pour iOS et Android, performantes et engageantes.</p>
+            </div>
+            <div class="service-card">
+                <span class="service-badge">Populaire</span>
+                <div class="service-icon">
+                    <i class="fa-solid fa-chart-line"></i>
+                </div>
+                <h3>Marketing Digital</h3>
+                <p>Stratégies SEO/SEA, social media et content marketing pour accroître votre visibilité.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fa-solid fa-lightbulb"></i>
+                </div>
+                <h3>Branding</h3>
+                <p>Création d'identité visuelle unique et cohérente qui reflète l'essence de votre marque.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fa-solid fa-chart-pie"></i>
+                </div>
+                <h3>Analytics & Data</h3>
+                <p>Analyse approfondie de vos données pour des décisions éclairées et une croissance mesurable.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section 
+    <section class="services" id="services">
+        <h2 class="section-title">Nos Services</h2>
+        <p class="section-subtitle">Des solutions digitales complètes pour propulser votre entreprise</p>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">💻</div>
+                <h3>Développement Web</h3>
+                <p>Sites web modernes, performants et responsive. Applications web sur mesure adaptées à vos besoins spécifiques.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🎨</div>
+                <h3>Design UX/UI</h3>
+                <p>Interfaces intuitives et esthétiques qui captivent vos utilisateurs et optimisent l'expérience digitale.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">📱</div>
+                <h3>Applications Mobile</h3>
+                <p>Applications natives et hybrides pour iOS et Android, performantes et engageantes.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🚀</div>
+                <h3>Marketing Digital</h3>
+                <p>Stratégies SEO/SEA, social media et content marketing pour accroître votre visibilité.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🎯</div>
+                <h3>Branding</h3>
+                <p>Création d'identité visuelle unique et cohérente qui reflète l'essence de votre marque.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">📊</div>
+                <h3>Analytics & Data</h3>
+                <p>Analyse approfondie de vos données pour des décisions éclairées et une croissance mesurable.</p>
+            </div>
+        </div>
+    </section>-->
+<!-- ...existing code... -->
+    <!-- Bundles / Forfaits -->
+    <section class="bundles" id="bundles">
+        <div class="bundles-wrapper">
+            <h2 class="section-title">Nos Forfaits</h2>
+            <p class="section-subtitle">Offres adaptées aux startups, PME, grandes entreprises et business </p>
+
+            <div class="bundle-toggle" aria-hidden="false">
+                <span class="toggle-label">Mensuel</span>
+                <label class="switch" aria-label="Basculer entre prix mensuel et annuel">
+                    <input type="checkbox" id="pricing-toggle" aria-checked="false"/>
+                    <span class="slider"></span>
+                </label>
+                <span class="toggle-label">Annuel <small>(10% de réduction)</small></span>
+            </div>
+
+            <div class="bundle-grid">
+                <article class="bundle-card">
+                    <header class="bundle-head">
+                        <h3>Starter Business</h3>
+                        <p class="bundle-sub">Pour démarrer</p>
+                    </header>
+                    <div class="bundle-price" data-monthly="100 000" data-annual="0" data-currency="XOF">100 000<span class="billing">/mois</span></div>
+                    <ul class="bundle-features">
+                        <li>Logo + Carte de Visite</li>
+                        <li>Page Facebook</li>
+                        <li>Affiche de Lancement</li>
+                    </ul>
+                    <div class="bundle-cta">
+                        <button class="btn-primary" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">Choisir</button>
+                    </div>
+                </article>
+
+                <article class="bundle-card popular">
+                    <div class="badge">Populaire</div>
+                    <header class="bundle-head">
+                        <h3>Booster Pro</h3>
+                        <p class="bundle-sub">Croissance & conversion</p>
+                    </header>
+                    <div class="bundle-price" data-monthly="250 000 " data-annual="0" data-currency="XOF">250 000 <span class="billing">/mois</span></div>
+                    <ul class="bundle-features">
+                        <li>Site Vitrine</li>
+                        <li>3 Visuels mensuels</li>
+                        <li>Gestion réseau sociaux (1 mois)</li>
+                    </ul>
+                    <div class="bundle-cta">
+                        <button class="btn-primary" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">Choisir</button>
+                    </div>
+                </article>
+
+                <article class="bundle-card">
+                    <header class="bundle-head">
+                        <h3>Full Digital</h3>
+                        <p class="bundle-sub">Sur-mesure & Évolutif</p>
+                    </header>
+                    <div class="bundle-price" data-monthly="500 000" data-annual="0" data-currency="XOF">500 000<span class="billing">/mois</span></div>
+                    <ul class="bundle-features">
+                        <li>Branding complet</li>
+                        <li>Site Web</li>
+                        <li>Community Management</li>
+                    </ul>
+                    <div class="bundle-cta">
+                        <button class="btn-primary" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">Contact pro</button>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+<!-- ...existing code... -->
+
+    <!-- Portfolio Section -->
+    <section class="portfolio" id="portfolio">
+        <h2 class="section-title">Nos Réalisations</h2>
+        <p class="section-subtitle">Découvrez quelques projets qui nous rendent fiers</p>
+        <div class="portfolio-grid">
+            <div class="portfolio-item">
+                <div class="portfolio-img"><img src="./Images/e-commerce.jpg" alt="e-commerce"></div>
+                <div class="portfolio-overlay">
+                    <h3>E-commerce Fashion</h3>
+                    <p>Plateforme complète avec +10k utilisateurs</p>
+                </div>
+            </div>
+            <div class="portfolio-item">
+                <div class="portfolio-img"><img src="./Images/fintech.jpg" alt="fintech"></div>
+                <div class="portfolio-overlay">
+                    <h3>Application FinTech</h3>
+                    <p>Solution bancaire mobile innovante</p>
+                </div>
+            </div>
+            <div class="portfolio-item">
+                <div class="portfolio-img"><img src="./Images/site web.jpg" alt="site corporate"></div>
+                <div class="portfolio-overlay">
+                    <h3>Site Corporate</h3>
+                    <p>Refonte complète pour un leader du marché</p>
+                </div>
+            </div>
+            <div class="portfolio-item">
+                <div class="portfolio-img"><img src="./Images/marketplace.jpg" alt="marketplace"></div>
+                <div class="portfolio-overlay">
+                    <h3>Marketplace B2B</h3>
+                    <p>Plateforme de mise en relation professionnelle</p>
+                </div>
+            </div>
+            <div class="portfolio-item">
+                <div class="portfolio-img"><img src="./Images/Événementiel.jpg" alt="Événementiel"></div>
+                <div class="portfolio-overlay">
+                    <h3>Site Événementiel</h3>
+                    <p>Billetterie en ligne avec 50k+ tickets vendus</p>
+                </div>
+            </div>
+            <div class="portfolio-item">
+                <div class="portfolio-img"><img src="./Images/Saas.jpg" alt="Saas"></div>
+                <div class="portfolio-overlay">
+                    <h3>Application SaaS</h3>
+                    <p>Outil de gestion de projet collaboratif</p>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="temoignages">
+        <h2 class="section-title">Ce que disent nos clients</h2>
+        <p class="section-subtitle">Leur satisfaction est notre meilleure récompense</p>
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <p class="testimonial-text">"Digisama a transformé notre présence en ligne. Leur professionnalisme et leur créativité ont dépassé toutes nos attentes. Une équipe exceptionnelle !"</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar"><img src="./Images/christopher-campbell-rDEOVtE7vOs-unsplash.jpg" alt="avatar"></div>
+                    <div class="author-info">
+                        <h4>Sophie Martin</h4>
+                        <p>CEO, TechStart</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <p class="testimonial-text">"Un accompagnement de A à Z, une écoute attentive et des résultats au-delà de nos espérances. Notre chiffre d'affaires a augmenté de 200% !"</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar"><img src="./Images/steward-masweneng-uIvjLq_q5g8-unsplash.jpg" alt="avatar"></div>
+                    <div class="author-info">
+                        <h4>Ahmed Diallo</h4>
+                        <p>Fondateur, EcoShop</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <p class="testimonial-text">"Réactivité, expertise technique et vision stratégique. Digisama est bien plus qu'une agence, c'est un véritable partenaire de croissance."</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar"><img src="./Images/christina-wocintechchat-com-SJvDxw0azqw-unsplash.jpg" alt="avatar"></div>
+                    <div class="author-info">
+                        <h4>Marie Dupont</h4>
+                        <p>Directrice Marketing, InnovCorp</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Mot du Directeur -->
+    <section class="director-section">
+        <div class="slider-wrapper">
+            <button class="slider-arrow prev-arrow" id="prevSlide">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M15 18l-6-6 6-6"/>
+                </svg>
+            </button>
+
+            <div class="slider-container" id="sliderContainer">
+                <!-- Slide 1: Directeur -->
+                <div class="slide active">
+                    <div class="director-container">
+                        <div class="director-image-wrapper">
+                            <div class="image-frame">
+                                <img src="./Images/dg.jpg" alt="Directeur" class="director-photo">
+                                <div class="image-overlay"></div>
+                            </div>
+                            <div class="floating-shape shape-1"></div>
+                            <div class="floating-shape shape-2"></div>
+                            <div class="floating-shape shape-3"></div>
+                        </div>
+                        
+                        <div class="director-content">
+                            <span class="director-label">Mot du Fondateur</span>
+                            <h2 class="director-title">Une vision pour l'excellence</h2>
+                            <div class="director-quote">
+                                <svg class="quote-icon" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M6 17h3l2-4V7H5v6h3zm8 0h3l2-4V7h-6v6h3z"/>
+                                </svg>
+                                <p class="director-text">
+                                    Notre mission est de créer des expériences exceptionnelles qui transforment 
+                                    la façon dont les entreprises interagissent avec leurs clients. Depuis notre 
+                                    création, nous nous engageons à fournir des solutions innovantes et sur mesure 
+                                    qui répondent aux défis uniques de chaque organisation.
+                                </p>
+                            </div>
+                            <div class="director-info">
+                                <div class="director-name">
+                                    <strong>Mame Alioune DIAW</strong>
+                                    <span>Fondateur DIGISAMA</span>
+                                </div>
+                                <div class="director-signature">
+                                    <svg viewBox="0 0 200 60" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M10 30 Q 30 10, 50 30 T 90 30 M 100 20 L 100 40 M 110 20 Q 120 20, 120 30 Q 120 40, 110 40 M 130 20 L 150 40 M 150 20 L 130 40 M 160 30 L 190 30 M 175 20 L 175 40"/>
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 2: Associé -->
+                <div class="slide">
+                    <div class="director-container">
+                        <div class="director-image-wrapper">
+                            <div class="image-frame">
+                                <img src="./Images/omar.jpg" alt="Associé" class="director-photo">
+                                <div class="image-overlay"></div>
+                            </div>
+                            <div class="floating-shape shape-1"></div>
+                            <div class="floating-shape shape-2"></div>
+                            <div class="floating-shape shape-3"></div>
+                        </div>
+                        
+                        <div class="director-content">
+                            <span class="director-label">Notre Associé</span>
+                            <h2 class="director-title">Innovation et Expertise</h2>
+                            <div class="director-quote">
+                                <svg class="quote-icon" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M6 17h3l2-4V7H5v6h3zm8 0h3l2-4V7h-6v6h3z"/>
+                                </svg>
+                                <p class="director-text">
+                                    L'innovation est au cœur de notre stratégie. Nous croyons fermement que la 
+                                    technologie doit servir l'humain et créer de la valeur durable. Mon engagement 
+                                    est de guider nos équipes vers l'excellence technique tout en maintenant une 
+                                    approche centrée sur les besoins réels de nos partenaires.
+                                </p>
+                            </div>
+                            <div class="director-info">
+                                <div class="director-name">
+                                    <strong>Omar Ngalla FAYE</strong>
+                                    <span>Associée Principale - Fondateur de Omarketing IT</span>
+                                </div>
+                                <div class="director-signature">
+                                    <svg viewBox="0 0 200 60" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M10 40 Q 20 20, 40 40 M 50 20 L 50 40 M 60 30 Q 70 20, 80 30 Q 90 40, 80 40 M 100 20 L 120 40 M 130 30 L 160 30 M 145 20 L 145 40"/>
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 3: CTO -->
+              <!--  <div class="slide">
+                    <div class="director-container">
+                        <div class="director-image-wrapper">
+                            <div class="image-frame">
+                                <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=600&q=80" alt="CTO" class="director-photo">
+                                <div class="image-overlay"></div>
+                            </div>
+                            <div class="floating-shape shape-1"></div>
+                            <div class="floating-shape shape-2"></div>
+                            <div class="floating-shape shape-3"></div>
+                        </div>
+                        
+                          <div class="director-content">
+                            <span class="director-label">Directeur Technique</span>
+                            <h2 class="director-title">Excellence Technologique</h2>
+                            <div class="director-quote">
+                                <svg class="quote-icon" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M6 17h3l2-4V7H5v6h3zm8 0h3l2-4V7h-6v6h3z"/>
+                                </svg>
+                                <p class="director-text">
+                                    La technologie évolue à une vitesse fulgurante, et notre rôle est de rester 
+                                    à la pointe tout en garantissant la fiabilité et la sécurité. Nous construisons 
+                                    des solutions robustes qui évoluent avec les besoins de nos clients, en 
+                                    adoptant les meilleures pratiques et les technologies les plus avancées.
+                                </p>
+                            </div>
+                         <div class="director-info">
+                                <div class="director-name">
+                                    <strong>Amadou NDIAYE</strong>
+                                    <span>Chief Technology Officer</span>
+                                </div>
+                                <div class="director-signature">
+                                    <svg viewBox="0 0 200 60" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M10 20 L 30 40 L 50 20 M 60 20 L 60 40 M 70 30 L 90 30 M 80 20 L 80 40 M 100 20 Q 110 20, 110 30 Q 110 40, 100 40 M 120 30 Q 140 10, 160 30 T 190 30"/>
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>-->
+
+            <button class="slider-arrow next-arrow" id="nextSlide">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M9 18l6-6-6-6"/>
+                </svg>
+            </button>
+
+            <div class="slider-dots" id="sliderDots">
+                <button class="dot active" data-slide="0"></button>
+                <button class="dot" data-slide="1"></button>
+                
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ...existing code... -->
+<!-- FAQ Section (place after Testimonials or where you want) -->
+<section class="faq" id="faq">
+    <div class="faq-wrapper">
+        <h2 class="section-title">Questions fréquentes</h2>
+        <p class="section-subtitle">Trouvez des réponses aux questions les plus fréquentes</p>
+
+        <div class="faq-list">
+            <div class="faq-item">
+                <button class="faq-toggle" aria-expanded="false" aria-controls="faq-panel-1" id="faq-button-1">
+                    <span class="faq-question">Qu’est-ce que Digisama et en quoi pouvez-vous aider mon entreprise ?</span>
+                   <span class="faq-icon" aria-hidden="true">
+    <!-- plus -->
+    <svg class="icon-plus" width="20" height="20" viewBox="0 0 24 24" fill="none">
+        <path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+    </svg>
+    <!-- minus -->
+    <svg class="icon-minus" width="20" height="20" viewBox="0 0 24 24" fill="none">
+        <path d="M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+    </svg>
+</span>
+                </button>
+                <div id="faq-panel-1" class="faq-panel" role="region" aria-labelledby="faq-button-1">
+                    <p>Digisama est une agence digitale spécialisée dans le marketing, la transformation numérique et le développement de solutions digitales. Nous aidons les entreprises à améliorer leur visibilité, attirer plus de clients et optimiser leurs processus grâce à des stratégies modernes et efficaces.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-toggle" aria-expanded="false" aria-controls="faq-panel-2" id="faq-button-2">
+                    <span class="faq-question">Proposez-vous des solutions adaptées aux petites entreprises ou aux startups ?</span>
+                    <span class="faq-icon" aria-hidden="true">
+                        <svg class="icon-plus" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                            <path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                        <svg class="icon-minus" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="display:none">
+                            <path d="M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                    </span>
+                </button>
+                <div id="faq-panel-2" class="faq-panel" role="region" aria-labelledby="faq-button-2">
+                    <p>Oui, nous créons des solutions sur mesure pour toutes les tailles d’entreprise. Digisama accompagne aussi bien les petites structures que les startups et les PME en proposant des services adaptés à leur budget et à leurs objectifs.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-toggle" aria-expanded="false" aria-controls="faq-panel-3" id="faq-button-3">
+                    <span class="faq-question">Quels types de services propose Digisama ?</span>
+                    <span class="faq-icon" aria-hidden="true">
+                        <svg class="icon-plus" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                            <path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                        <svg class="icon-minus" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="display:none">
+                            <path d="M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                    </span>
+                </button>
+                <div id="faq-panel-3" class="faq-panel" role="region" aria-labelledby="faq-button-3">
+                    <p>Nous offrons un large éventail de services : création de sites web, gestion des réseaux sociaux, branding, conception graphique, référencement (SEO), publicité digitale, audits marketing, automatisation, transformation digitale, et accompagnement stratégique.</p>
+                </div>
+            </div>
+
+             <div class="faq-item">
+                <button class="faq-toggle" aria-expanded="false" aria-controls="faq-panel-3" id="faq-button-3">
+                    <span class="faq-question">Combien de temps prend la conception d’un site web ?</span>
+                    <span class="faq-icon" aria-hidden="true">
+                        <svg class="icon-plus" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                            <path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                        <svg class="icon-minus" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="display:none">
+                            <path d="M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                    </span>
+                </button>
+                <div id="faq-panel-3" class="faq-panel" role="region" aria-labelledby="faq-button-3">
+                    <p>La durée dépend de la complexité du projet. En général, un site vitrine prend 1 à 3 semaines, tandis qu’un site e-commerce peut demander 3 à 6 semaines. Nous travaillons avec un planning précis pour assurer une livraison rapide et professionnelle.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- backdrop used to close the open FAQ if user clicks outside -->
+<div id="faq-backdrop" class="faq-backdrop" aria-hidden="true"></div>
+
+    <!-- CTA Section -->
+   <!-- <section class="cta-section" >
+        <h2>Prêt à donner vie à votre projet ?</h2>
+        <p>Parlons de vos objectifs et créons ensemble quelque chose d'extraordinaire</p>
+        <button class="btn-primary">Contactez-nous maintenant</button>
+    </section>-->
+<!-- CTA Section -->
+    <div class="contact-container" id="contact">
+        <div class="form-section">
+            <h2>Prêt à donner vie à votre projet ?</h2>
+                <p>Parlons de vos objectifs et créons ensemble quelque chose d'extraordinaire</p>
+            <form id="contactForm">
+                <div class="form-group">
+                    <label>Je suis</label>
+                    <input type="text" id="name" placeholder="Votre Nom et Prénom..." required>
+                </div>
+
+                <div class="form-group">
+                    <label>et je veux un service pour...</label>
+                    <div class="toggle-buttons">
+                        <button type="button" class="toggle-btn active" data-type="individual">Individuel</button>
+                        <button type="button" class="toggle-btn" data-type="company">Une Compagnie</button>
+                    </div>
+                </div>
+
+                <div class="form-field" id="companyField">
+                    <div class="form-group">
+                        <label>Nom de la Compagnie</label>
+                        <input type="text" id="companyName" placeholder="Le nom de votre Compagnie...">
+                    </div>
+                </div>
+
+                <div class="form-field" id="emailField">
+                    <div class="form-group">
+                        <label>Email...</label>
+                        <input type="email" id="email" placeholder="your.email@example.sn" required>
+                    </div>
+                </div>
+
+                <div class="form-field" id="phoneField">
+                    <div class="form-group">
+                        <label>Numéro de Téléphone</label>
+                        <input type="tel" id="phone" placeholder="+221 XX XXX XX XX">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Information sur le Projet (decrivez vos attentes)...</label>
+                    <textarea id="message" placeholder="Vous desirez..." required></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">Validez et Envoyez</button>
+            </form>
+        </div>
+
+        <div class="image-section">
+            <img id="individualImage" src="./Images/individuel.jpg" alt="Individual workspace">
+            <img id="companyImage" class="hidden" src="./Images/Compagnie.jpg" alt="Company office">
+        </div>
+    </div>
+
+ <section class="partners-section">
+        <div class="partners-header">
+            <h2>Nos Partenaires de Confiance</h2>
+            <p>Ils nous font confiance pour transformer leur présence digitale et atteindre leurs objectifs de croissance</p>
+        </div>
+
+        <div class="partners-container">
+            <!-- Grille de partenaires -->
+            <div class="partners-grid">
+                <div class="partner-item">
+                    <img src="./Images/OMARKETING1-removebg-preview.png" alt="Omarketing" class="partner-logo">
+                    <span class="partner-badge">Premium</span>
+                </div>
+
+                <div class="partner-item">
+                    <img src="./Images/ccbm.png" alt="ccbm" class="partner-logo">
+                </div>
+
+                <div class="partner-item">
+                    <img src="./Images/jumia-550x550-1-500x500-removebg-preview.png" alt="Jumia" class="partner-logo">
+                    <span class="partner-badge">Premium</span>
+                </div>
+
+                <div class="partner-item">
+                    <img src="./Images/png-clipart-swoosh-nike-nike-angle-triangle-removebg-preview.png" alt="nike" class="partner-logo">
+                </div>
+
+                <div class="partner-item">
+                    <img src="./Images/1-removebg-preview.png" alt="Kman" class="partner-logo">
+                </div>
+
+                <div class="partner-item">
+                    <img src="https://via.placeholder.com/200x80/6BC2E8/FFFFFF?text=WebSolutions" alt="WebSolutions" class="partner-logo">
+                </div>
+
+                <div class="partner-item">
+                    <img src="https://via.placeholder.com/200x80/4A9EC5/FFFFFF?text=DataFlow" alt="DataFlow" class="partner-logo">
+                </div>
+
+                <div class="partner-item">
+                    <img src="https://via.placeholder.com/200x80/2C5F7D/FFFFFF?text=AppMakers" alt="AppMakers" class="partner-logo">
+                    <span class="partner-badge">Premium</span>
+                </div>
+
+                <div class="partner-item">
+                    <img src="https://via.placeholder.com/200x80/6BC2E8/FFFFFF?text=BizGrow" alt="BizGrow" class="partner-logo">
+                </div>
+
+                <div class="partner-item">
+                    <img src="https://via.placeholder.com/200x80/4A9EC5/FFFFFF?text=NextGen" alt="NextGen" class="partner-logo">
+                </div>
+
+                
+            </div>
+
+            <!-- Marquee alternative (optionnel - caché par défaut) -->
+            <div class="partners-marquee" style="display: none;">
+                <div class="marquee-content">
+                    <!-- Première série -->
+                    <div class="marquee-item">
+                        <img src="https://via.placeholder.com/180x70/4A9EC5/FFFFFF?text=Partner1" alt="Partner 1">
+                    </div>
+                    <div class="marquee-item">
+                        <img src="https://via.placeholder.com/180x70/2C5F7D/FFFFFF?text=Partner2" alt="Partner 2">
+                    </div>
+                    <div class="marquee-item">
+                        <img src="https://via.placeholder.com/180x70/6BC2E8/FFFFFF?text=Partner3" alt="Partner 3">
+                    </div>
+                    <div class="marquee-item">
+                        <img src="https://via.placeholder.com/180x70/4A9EC5/FFFFFF?text=Partner4" alt="Partner 4">
+                    </div>
+                    <div class="marquee-item">
+                        <img src="https://via.placeholder.com/180x70/2C5F7D/FFFFFF?text=Partner5" alt="Partner 5">
+                    </div>
+                    <div class="marquee-item">
+                        <img src="https://via.placeholder.com/180x70/6BC2E8/FFFFFF?text=Partner6" alt="Partner 6">
+                    </div>
+                    <!-- Duplication pour effet infini -->
+                    <div class="marquee-item">
+                        <img src="https://via.placeholder.com/180x70/4A9EC5/FFFFFF?text=Partner1" alt="Partner 1">
+                    </div>
+                    <div class="marquee-item">
+                        <img src="https://via.placeholder.com/180x70/2C5F7D/FFFFFF?text=Partner2" alt="Partner 2">
+                    </div>
+                    <div class="marquee-item">
+                        <img src="https://via.placeholder.com/180x70/6BC2E8/FFFFFF?text=Partner3" alt="Partner 3">
+                    </div>
+                    <div class="marquee-item">
+                        <img src="https://via.placeholder.com/180x70/4A9EC5/FFFFFF?text=Partner4" alt="Partner 4">
+                    </div>
+                    <div class="marquee-item">
+                        <img src="https://via.placeholder.com/180x70/2C5F7D/FFFFFF?text=Partner5" alt="Partner 5">
+                    </div>
+                    <div class="marquee-item">
+                        <img src="https://via.placeholder.com/180x70/6BC2E8/FFFFFF?text=Partner6" alt="Partner 6">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Statistiques 
+            <div class="partners-stats">
+                <div class="stat-item">
+                    <span class="stat-number">50+</span>
+                    <span class="stat-label">Partenaires Actifs</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">15</span>
+                    <span class="stat-label">Pays</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">98%</span>
+                    <span class="stat-label">Taux de Satisfaction</span>
+                </div>
+            </div>-->
+
+            <!-- Call to Action 
+            <div class="partners-cta">
+                <h3>Devenez Partenaire</h3>
+                <p>Rejoignez notre réseau de partenaires et développons ensemble des solutions digitales innovantes</p>
+                <a href="/contact" class="btn-partner">Devenir Partenaire</a>
+            </div>
+        </div>-->
+    </section>
+    <br><br><br><br>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>DIGISAMA</h3>
+                <p>Votre agence digitale premium pour transformer vos ambitions en réalité digitale. Innovation, créativité et excellence à chaque projet.</p>
+                <div class="social-icons">
+                    <div class="social-icon">f</div>
+                    <div class="social-icon">in</div>
+                    <div class="social-icon">tw</div>
+                    <div class="social-icon">ig</div>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Services</h3>
+                <ul class="footer-links">
+                    <li><a href="#services">Développement Web</a></li>
+                    <li><a href="#services">Design UX/UI</a></li>
+                    <li><a href="#services">Applications Mobile</a></li>
+                    <li><a href="#services">Marketing Digital</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Entreprise</h3>
+                <ul class="footer-links">
+                    <li><a href="#accueil">À propos</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#temoignages">Témoignages</a></li>
+                    <li><a href="#contact">Carrières</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <ul class="footer-links">
+                    <li>📧 contact@digisama.com</li>
+                    <li>📱 +221 XX XXX XX XX</li>
+                    <li>📍 Dakar, Sénégal</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Digisama. Tous droits réservés. Conçu avec passion 💙</p>
+        </div>
+    </footer>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+</body>
+</html>
